@@ -4,6 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
     <title>Sign-up Form</title>
   </head>
   <body>
@@ -22,45 +26,54 @@
         </div>
       </div>
 
-      <div class="content">
+      <div class="right-side">
         <div class="section1">
           <p>
             This is not a real online service! You know you need something like
             this in your life to help you realize your deepest dreams. Sign up
             <em>now</em> to get started.
           </p>
-          <p>You <em>know</em> you wnat to.</p>
+          <p>You <em>know</em> you want to.</p>
         </div>
 
         <div class="section2">
           <form id="signup-form">
             <legend>Let's do this!</legend>
-            <div>
-              <label for="first_name">FIRST NANE</label>
-              <input type="text" id="first_name" name="first_name" />
-
-              <label for="last_name">LAST NANE</label>
-              <input type="text" id="last_name" name="last_name" />
+            <div class="form-group">
+              <div class="form-unit">
+                <label for="first_name">FIRST NAME</label>
+                <input type="text" id="first_name" name="first_name" />
+              </div>
+              <div class="form-unit">
+                <label for="last_name">LAST NAME</label>
+                <input type="text" id="last_name" name="last_name" />
+              </div>
             </div>
 
-            <div>
-              <label for="email">EMAIL</label>
-              <input type="text" id="email" name="email" />
-
-              <label for="phone_number">PHONE NUMBER</label>
-              <input type="tel" id="phone_number" name="phone_number" />
+            <div class="form-group">
+              <div class="form-unit">
+                <label for="email">EMAIL</label>
+                <input type="text" id="email" name="email" />
+              </div>
+              <div class="form-unit">
+                <label for="phone_number">PHONE NUMBER</label>
+                <input type="tel" id="phone_number" name="phone_number" />
+              </div>
             </div>
 
-            <div>
-              <label for="password">PASSWORD</label>
-              <input type="password" id="password" name="password" />
-
-              <label for="confirm_password">CONFIRM PASSWORD</label>
-              <input
-                type="password"
-                id="confirm_password"
-                name="confirm_password"
-              />
+            <div class="form-group">
+              <div class="form-unit">
+                <label for="password">PASSWORD</label>
+                <input type="password" id="password" name="password" />
+              </div>
+              <div class="form-unit">
+                <label for="confirm_password">CONFIRM PASSWORD</label>
+                <input
+                  type="password"
+                  id="confirm_password"
+                  name="confirm_password"
+                />
+              </div>
             </div>
           </form>
         </div>
