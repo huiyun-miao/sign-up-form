@@ -56,6 +56,19 @@
   background-color: #f9fafb;
 }
 
+.section1 p {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.section1 p:first-child {
+  padding: 10% 150px 30px 50px;
+}
+
+.section1 p:last-child {
+  padding: 0 150px 30px 50px;
+}
+
 .section2 {
   position: relative;
   height: 260px;
