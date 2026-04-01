@@ -7,6 +7,7 @@
   display: flex;
 }
 
+/* left side */
 .left-side {
   position: relative;
   height: 100vh;
@@ -46,14 +47,20 @@
   color: white;
 }
 
+/* right side */
 .right-side {
   flex: 1;
   font-family: Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
 }
 
+/* section 1 */
 .section1 {
   height: 35%;
   background-color: #f9fafb;
+  padding: 10% 150px 30px 50px;
+  box-sizing: border-box;
 }
 
 .section1 p {
@@ -62,35 +69,25 @@
 }
 
 .section1 p:first-child {
-  padding: 10% 150px 30px 50px;
+  margin-bottom: 30px;
 }
 
-.section1 p:last-child {
-  padding: 0 150px 30px 50px;
-}
-
+/* section 2 */
 .section2 {
   position: relative;
   height: 260px;
   background-color: white;
   box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.25);
   z-index: 1;
+  padding-top: 20px;
+  padding-left: 50px;
+  box-sizing: border-box;
 }
 
-.section3 {
-  position: relative;
-  background-color: #f9fafb;
-  z-index: 0;
-}
-
+/* form */
 input,
 button {
   font: inherit;
-}
-
-form {
-  padding-top: 20px;
-  padding-left: 50px;
 }
 
 legend {
@@ -123,4 +120,34 @@ input {
   display: flex;
   flex-direction: column;
   gap: 2px;
+}
+
+.section3 {
+  position: relative;
+  background-color: #f9fafb;
+  z-index: 0;
+  padding: 40px 50px;
+  box-sizing: border-box;
+  flex: 1;
+}
+
+button {
+  background-color: #596d48;
+  border: none;
+  color: #f9fafb;
+  padding: 10px 40px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 5px;
+  margin-bottom: 30px;
+}
+
+.section3 p,
+.section3 a {
+  font-size: 14px;
+}
+
+a {
+  color: #596d48;
+  font-weight: 500;
 }
