@@ -64,7 +64,13 @@
             <div class="form-group">
               <div class="form-unit">
                 <label for="password">PASSWORD</label>
-                <input type="password" id="password" name="password" />
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  required
+                  minlength="8"
+                />
               </div>
               <div class="form-unit">
                 <label for="confirm_password">CONFIRM PASSWORD</label>
@@ -72,6 +78,8 @@
                   type="password"
                   id="confirm_password"
                   name="confirm_password"
+                  required
+                  minlength="8"
                 />
               </div>
             </div>
