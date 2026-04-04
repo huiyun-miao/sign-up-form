@@ -1,11 +1,20 @@
 * {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 @font-face {
   font-family: "Norse";
   src: url(fonts/Norsebold.otf);
+}
+
+.section1 p,
+legend,
+label,
+button,
+a {
+  font-weight: 500;
 }
 
 .container {
@@ -67,12 +76,10 @@
   height: 35%;
   background-color: #f9fafb;
   padding: 10% 150px 30px 50px;
-  box-sizing: border-box;
 }
 
 .section1 p {
   font-size: 20px;
-  font-weight: 500;
 }
 
 .section1 p:first-child {
@@ -88,7 +95,6 @@
   z-index: 1;
   padding-top: 20px;
   padding-left: 50px;
-  box-sizing: border-box;
 }
 
 /* form */
@@ -99,7 +105,6 @@ button {
 
 legend {
   font-size: 20px;
-  font-weight: 500;
   margin-bottom: 20px;
 }
 
@@ -107,7 +112,6 @@ label {
   font-size: 11px;
   color: rgb(94, 94, 94);
   letter-spacing: 2px;
-  font-weight: 500;
 }
 
 input {
@@ -145,12 +149,12 @@ input:focus {
   gap: 2px;
 }
 
+/* section 3 */
 .section3 {
   position: relative;
   background-color: #f9fafb;
   z-index: 0;
   padding: 40px 50px;
-  box-sizing: border-box;
   flex: 1;
 }
 
@@ -159,12 +163,11 @@ button {
   border: none;
   color: #f9fafb;
   padding: 10px 40px;
-  font-size: 14px;
-  font-weight: 500;
   border-radius: 5px;
   margin-bottom: 30px;
 }
 
+button,
 .section3 p,
 .section3 a {
   font-size: 14px;
@@ -172,5 +175,4 @@ button {
 
 a {
   color: #596d48;
-  font-weight: 500;
 }
